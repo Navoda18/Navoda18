@@ -80,7 +80,7 @@ Exploring open-source development through the Spring Guides project and learning
 ## 📫 Connect With Me
 
 - GitHub: [@Navoda18](https://github.com/Navoda18)
-- LinkedIn: Add your LinkedIn profile link here
+- LinkedIn: www.linkedin.com/in/navoda-erandi-236077391
 
 ---
 
