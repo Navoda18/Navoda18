@@ -1,30 +1,36 @@
 # Hi, I'm Navoda 👋
 
-### Computer Engineering Undergraduate | Aspiring Software Engineer
+### Computer Engineering Undergraduate | Aspiring Software Engineer | AI/ML Enthusiast
 
-I'm a Computer Engineering undergraduate at the University of Peradeniya, interested in building reliable, useful software and learning how real-world engineering teams develop applications.
+I'm a Computer Engineering undergraduate at the University of Peradeniya, passionate about building software solutions and exploring emerging technologies.
 
-I'm currently strengthening my skills in backend development, full-stack engineering, databases, and software architecture while preparing for software engineering internship opportunities.
+My primary interests are Software Engineering, Full-Stack Development, and Backend Engineering. I'm also interested in Artificial Intelligence and Machine Learning, particularly in exploring how AI can be integrated into practical software applications.
+
+I'm continuously learning, building projects, and exploring open-source contributions to strengthen my engineering skills.
 
 ## 💻 Technologies & Tools
 
-**Languages**
+**Programming Languages**
 - Java
 - TypeScript / JavaScript
 - Python
 
-**Backend**
+**Backend Development**
 - Spring Boot
 - Node.js
 - Fastify
 - REST APIs
 
-**Frontend**
+**Frontend Development**
 - React
 - HTML / CSS
 
 **Databases**
 - PostgreSQL
+
+**AI & Machine Learning**
+- Exploring Artificial Intelligence and Machine Learning
+- Interested in AI-powered applications and intelligent systems
 
 **Tools**
 - Git & GitHub
@@ -35,15 +41,15 @@ I'm currently strengthening my skills in backend development, full-stack enginee
 
 ### EventStack – Event Management System
 A full-stack event management application.
-- React and TypeScript frontend
+- React and TypeScript
 - Fastify backend
-- PostgreSQL database
+- PostgreSQL
 - Authentication and role-based access
 
 [View Repository](https://github.com/Navoda18/Eventstack_Event_Management_System)
 
 ### CrackBot – Autonomous Railway Inspection Robot
-An IoT-based project exploring automated railway crack inspection.
+An IoT-based railway inspection project.
 - ESP32 and ESP32-CAM
 - Sensor-based crack detection
 - AWS IoT integration
@@ -58,18 +64,18 @@ A project focused on multi-tenant AI gateway and observability.
 
 ## 🌱 Currently Learning
 
-- Java and Spring Boot development
-- Backend architecture and REST API design
-- Authentication and application security
-- Data structures and algorithms
+- Java and Spring Boot
+- Backend architecture and REST API development
+- Data Structures and Algorithms
+- Software Engineering best practices
+- Artificial Intelligence and Machine Learning fundamentals
 - Open-source contribution workflows
-- Software testing and clean code practices
 
 ## 🤝 Open Source
 
-Exploring open-source development through the Spring Guides project and learning collaborative development workflows using Git, branches, issues, and pull requests.
+Exploring open-source development through the Spring Guides project and learning collaborative development practices using Git, branches, issues, and pull requests.
 
-[My Spring Guides Fork](https://github.com/Navoda18/tut-spring-security-and-angular-js)
+[View Spring Guides Fork](https://github.com/Navoda18/tut-spring-security-and-angular-js)
 
 ## 📫 Connect With Me
 
@@ -78,4 +84,4 @@ Exploring open-source development through the Spring Guides project and learning
 
 ---
 
-*Always learning, building, and improving.*
+*Always learning, building, and exploring new technologies.*
